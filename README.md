@@ -77,20 +77,17 @@
 - **User Verification** - Approval dan verifikasi akun nasabah
 
 ### 🏠 **Dashboard Nasabah**
-- **Profil Management** - Update data personal dan rekening bank
+- **Profil Management** - Update data personal
 - **Setoran Sampah** - Input berat sampah per kategori
 - **Riwayat Transaksi** - History lengkap dengan filter dan search
 - **Saldo & Poin** - Monitoring real-time dengan notifikasi
 - **Tukar Reward** - Katalog hadiah yang tersedia
-- **Transfer Saldo** - Kirim saldo ke sesama nasabah
-- **Withdrawal** - Penarikan saldo ke rekening bank
 
 ### 💰 **Sistem Transaksi**
 - Input multiple kategori sampah dalam satu transaksi
 - Kalkulasi otomatis berdasarkan berat × harga per kg
 - System poin reward (1 kg = 1 poin)
 - Status tracking (Pending → Approved → Completed)
-- Notification system untuk setiap perubahan status
 
 ### 🎁 **Reward System**
 - Katalog reward dengan poin cost
@@ -199,7 +196,7 @@ Pastikan sistem Anda memiliki:
 
 #### 1. **Clone Repository**
 ```bash
-git clone https://github.com/yourusername/EcoPoint_Sistem_Bank_Sampah_Digital.git
+git clone https://github.com/Haluluya/EcoPoint-Sistem-Bank-Sampah-Digital.git
 cd EcoPoint_Sistem_Bank_Sampah_Digital
 ```
 
@@ -334,22 +331,6 @@ php artisan route:list
 ## 📸 Screenshot & Demo
 
 > **Note:** Screenshot berikut menampilkan interface actual dari sistem EcoPoint dengan data demo yang realistis.
-
-### 🏠 Landing Page & Welcome
-![Landing Page](docs/images/landing-page.png)
-*Halaman utama EcoPoint dengan hero section, fitur overview, dan call-to-action yang menarik*
-
-<details>
-<summary>� Detail Fitur Landing Page</summary>
-
-- **Hero Section:** Penjelasan singkat misi EcoPoint
-- **Feature Highlights:** 3 fitur utama dengan icon menarik
-- **Statistics Counter:** Real-time data pengguna dan sampah terkumpul
-- **CTA Buttons:** Register untuk nasabah dan login untuk admin
-- **Footer:** Link bantuan, kontak, dan media sosial
-</details>
-
----
 
 ### 🔐 Authentication System
 ![Login Page](docs/images/login-page.png)
@@ -639,40 +620,6 @@ php artisan route:list
 
 ---
 
-### 🖼️ UI/UX Design Highlights
-
-#### 🎨 Design System
-![Design System](docs/images/design-system.png)
-*Color palette, typography, dan component library yang consistent*
-
-#### 🌙 Dark Mode Support
-![Dark Mode](docs/images/dark-mode.png)
-*Complete dark mode implementation dengan automatic switching*
-
-#### ♿ Accessibility Features
-![Accessibility](docs/images/accessibility.png)
-*WCAG compliance dengan screen reader support dan keyboard navigation*
-
-<details>
-<summary>🎨 Design & Accessibility Details</summary>
-
-**Design System:**
-- Consistent color palette dengan semantic naming
-- Typography scale dengan readability optimization
-- Component library dengan reusable elements
-- Icon system dengan SVG sprites
-- Spacing system dengan 8px grid
-
-**Accessibility:**
-- WCAG 2.1 AA compliance
-- Screen reader support dengan ARIA labels
-- Keyboard navigation untuk all interactions
-- High contrast mode support
-- Font size adjustment capabilities
-- Color blind friendly palette
-</details>
-
----
 
 ## 🎯 Demo Environment
 
@@ -884,20 +831,6 @@ Kami menyambut kontribusi dari community! Silakan baca [Contributing Guidelines]
 
 ---
 
-## 📄 License
-
-Proyek ini dilisensikan di bawah [MIT License](LICENSE) - lihat file LICENSE untuk detail lengkap.
-
----
-
-## 📞 Support & Contact
-
-- **Email:** support@ecopoint.com
-- **Documentation:** [Wiki](https://github.com/yourusername/ecopoint/wiki)
-- **Issues:** [GitHub Issues](https://github.com/yourusername/ecopoint/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/yourusername/ecopoint/discussions)
-
----
 
 <div align="center">
 
