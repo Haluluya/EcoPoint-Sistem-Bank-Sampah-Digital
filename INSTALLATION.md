@@ -482,12 +482,4 @@ DB::getQueryLog();
 - [Laravel Community](https://laravel.com/community)
 - [Stack Overflow](https://stackoverflow.com/questions/tagged/laravel)
 - [EcoPoint GitHub Issues](https://github.com/yourusername/ecopoint/issues)
-
-### Professional Support
-- Email: support@ecopoint.com
-- Phone: +62-xxx-xxxx-xxxx
-- Business Hours: 09:00 - 17:00 WIB (Monday - Friday)
-
----
-
-*Last updated: September 7, 2025*
+-
